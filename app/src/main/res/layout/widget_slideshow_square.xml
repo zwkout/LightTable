@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- シャッフルのウィジェット・正方形（SPEC 4.5）。widget_slideshow と同じ作りで、写真の入れ物いっぱいに中央を切り取って出す。
+     写真は 1 枚ずつ角丸で切る（送る途中でも、写真の上下の端が角丸になる）。
+     白い台は、ホーム画面の枠の短いほうに合わせた正方形にして、枠の中央に置く（余りは透明。2026-12-29 に利用者が決めた）。
+     枠の形はホーム画面ごとに違い、向きを変えても作り直されないので、大きさは決め打ちせずにレイアウトで求める：
+     見えない正方形の絵（widget_square）が、比率を保ったまま枠に収まるいちばん大きい形になり、台はその四辺にそろう -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_square"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:adjustViewBounds="true"
+        android:importantForAccessibility="no"
+        android:src="@drawable/widget_square"
+        android:visibility="invisible" />
+
+    <FrameLayout
+        android:id="@android:id/background"
+        style="@style/LtWidget.Tile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@id/widget_square"
+        android:layout_alignTop="@id/widget_square"
+        android:layout_alignEnd="@id/widget_square"
+        android:layout_alignBottom="@id/widget_square">
+
+        <FrameLayout
+            android:id="@+id/widget_clip"
+            style="@style/LtWidget.Clip">
+
+            <ViewFlipper
+                android:id="@+id/widget_flipper"
+                style="@style/LtWidget.Flipper">
+
+                <FrameLayout
+                    android:id="@+id/widget_slot_0"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/widget_photo_inner"
+                    android:clipToOutline="true">
+
+                    <ImageView
+                        android:id="@+id/widget_photo_0"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/widget_slot_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/widget_photo_inner"
+                    android:clipToOutline="true">
+
+                    <ImageView
+                        android:id="@+id/widget_photo_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop" />
+                </FrameLayout>
+            </ViewFlipper>
+        </FrameLayout>
+
+        <include layout="@layout/widget_empty_logo" />
+    </FrameLayout>
+</RelativeLayout>

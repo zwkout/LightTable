@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 起動画面の動くアイコン：D「台に置く」（640ms）。生成元 design/icon/gen.py -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <group android:name="k0" android:pivotX="36.78" android:pivotY="42.63"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k0p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M31.38,38.5 H42.18 A0.8,0.8 0 0 1 42.98,39.3 V45.97 A0.8,0.8 0 0 1 42.18,46.77 H31.38 A0.8,0.8 0 0 1 30.58,45.97 V39.3 A0.8,0.8 0 0 1 31.38,38.5 Z" />
+            </group>
+            <group android:name="k1" android:pivotX="52.28" android:pivotY="42.63"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k1p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M46.88,38.5 H57.68 A0.8,0.8 0 0 1 58.48,39.3 V45.97 A0.8,0.8 0 0 1 57.68,46.77 H46.88 A0.8,0.8 0 0 1 46.08,45.97 V39.3 A0.8,0.8 0 0 1 46.88,38.5 Z" />
+            </group>
+            <group android:name="k2" android:pivotX="67.78" android:pivotY="42.63"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k2p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M62.38,38.5 H73.18 A0.8,0.8 0 0 1 73.98,39.3 V45.97 A0.8,0.8 0 0 1 73.18,46.77 H62.38 A0.8,0.8 0 0 1 61.58,45.97 V39.3 A0.8,0.8 0 0 1 62.38,38.5 Z" />
+            </group>
+            <group android:name="k3" android:pivotX="36.78" android:pivotY="54"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k3p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M31.38,49.87 H42.18 A0.8,0.8 0 0 1 42.98,50.67 V57.33 A0.8,0.8 0 0 1 42.18,58.13 H31.38 A0.8,0.8 0 0 1 30.58,57.33 V50.67 A0.8,0.8 0 0 1 31.38,49.87 Z" />
+            </group>
+            <group android:name="k4" android:pivotX="52.28" android:pivotY="54"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k4p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M46.88,49.87 H57.68 A0.8,0.8 0 0 1 58.48,50.67 V57.33 A0.8,0.8 0 0 1 57.68,58.13 H46.88 A0.8,0.8 0 0 1 46.08,57.33 V50.67 A0.8,0.8 0 0 1 46.88,49.87 Z" />
+            </group>
+            <group android:name="k5" android:pivotX="67.78" android:pivotY="54"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k5p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M62.38,49.87 H73.18 A0.8,0.8 0 0 1 73.98,50.67 V57.33 A0.8,0.8 0 0 1 73.18,58.13 H62.38 A0.8,0.8 0 0 1 61.58,57.33 V50.67 A0.8,0.8 0 0 1 62.38,49.87 Z" />
+            </group>
+            <group android:name="k6" android:pivotX="36.78" android:pivotY="65.37"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k6p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M31.38,61.23 H42.18 A0.8,0.8 0 0 1 42.98,62.03 V68.7 A0.8,0.8 0 0 1 42.18,69.5 H31.38 A0.8,0.8 0 0 1 30.58,68.7 V62.03 A0.8,0.8 0 0 1 31.38,61.23 Z" />
+            </group>
+            <group android:name="k7" android:pivotX="52.28" android:pivotY="65.37"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k7p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M46.88,61.23 H57.68 A0.8,0.8 0 0 1 58.48,62.03 V68.7 A0.8,0.8 0 0 1 57.68,69.5 H46.88 A0.8,0.8 0 0 1 46.08,68.7 V62.03 A0.8,0.8 0 0 1 46.88,61.23 Z" />
+            </group>
+            <group android:name="k8" android:pivotX="67.78" android:pivotY="65.37"
+                android:scaleX="1.18" android:scaleY="1.18">
+                <path android:name="k8p" android:fillColor="#FF161616" android:fillAlpha="0"
+                    android:pathData="M62.38,61.23 H73.18 A0.8,0.8 0 0 1 73.98,62.03 V68.7 A0.8,0.8 0 0 1 73.18,69.5 H62.38 A0.8,0.8 0 0 1 61.58,68.7 V62.03 A0.8,0.8 0 0 1 62.38,61.23 Z" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="k0">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="125" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="125" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k0p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="125" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k1">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="25" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="25" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k1p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="25" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k2">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="150" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="150" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k2p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="150" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k3">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="50" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="50" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k3p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="50" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k4">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="0" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="0" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k4p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="0" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k5">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="75" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="75" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="translateX" android:valueFrom="0" android:valueTo="6.89"
+                        android:startOffset="420" android:duration="220" android:interpolator="@android:interpolator/fast_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k5p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="75" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="fillColor" android:valueType="colorType"
+                        android:valueFrom="#FF161616" android:valueTo="#FFD93A1E"
+                        android:startOffset="420" android:duration="220" android:interpolator="@android:interpolator/fast_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k6">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="175" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="175" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k6p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="175" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k7">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="100" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="100" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k7p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="100" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k8">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="scaleX" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="200" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+                    <objectAnimator android:propertyName="scaleY" android:valueFrom="1.18" android:valueTo="1"
+                        android:startOffset="200" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="k8p">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                    <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                        android:startOffset="200" android:duration="280" android:interpolator="@android:interpolator/decelerate_cubic" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 90° 回転（左回り）。線のアイコン（24 グリッド、線幅 1.6）。design/source/Viewer・ViewerEdit の絵は矢印が右回りだったので、左右を反転した（K-8）。色は使う側で tint する -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5.5,9h8a1.5,1.5 0,0 1,1.5,1.5v8a1.5,1.5 0,0 1,-1.5,1.5h-8a1.5,1.5 0,0 1,-1.5,-1.5v-8a1.5,1.5 0,0 1,1.5,-1.5z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20,13V8a4,4 0,0 0,-4,-4h-5"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M13.5,1.8L11,4l2.5,2.2"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

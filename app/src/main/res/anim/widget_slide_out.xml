@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 前の写真が上へ抜ける（widget_slide_in と対） -->
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="@integer/widget_slide_ms"
+    android:fromYDelta="0%"
+    android:interpolator="@android:interpolator/fast_out_slow_in"
+    android:toYDelta="-107%" />

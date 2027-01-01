@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 登録したフォルダの写真・動画を読む。書き込み（インポート）は MediaStore への挿入なので権限は要らない -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!-- Android 14 以降の「選んだ写真だけ許可」を受けられるようにする（その状態では索引を作らず、全体の許可をお願いする） -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <!-- 写真に埋め込まれた位置を読む。編集の書き出しに、元の写真の位置を写すため（ないと、ほかのアプリの写真は位置が消えて読める。SPEC 4.3.3） -->
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+    <!-- 取り込み（コピー）の進み具合を、フォアグラウンドの通知に出す -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- Android 16 以降：取り込み中の通知を Live Update（ステータスバーのチップと、ロック画面の上のほう）に出す -->
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <!-- 地図の絵を読む（SPEC 8.7。地図のタブ）。アプリがネットを使うのはここだけ -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".LightTableApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LightTable">
+        <!-- 地図の API キー（SPEC 8.7）。local.properties の MAPS_API_KEY から入る（app/build.gradle.kts）。ないビルドはダミー -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${mapsApiKey}" />
+        <!-- 端末の地図が古い描き方（legacy renderer）のとき、Play 開発者サービスの地図が org.apache.http を使う。
+             Android 9 以降はアプリに入っていないので、ないと地図のタブを開いた途端に落ちる（エミュレータで落ちた） -->
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+        <!-- 回転（ギャラリーだけ。SPEC 4.9）と折りたたみの開閉では作り直さない。画面の状態と動きをそのまま続ける -->
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- アイコンの長押しのメニュー（ウィジェットを追加）は、ホーム画面が置く要求に応じるときだけアプリから付ける（WidgetShortcut） -->
+        </activity>
+
+        <!-- ウィジェットの設定（SPEC 4.5）。ホーム画面がウィジェットを置くとき・設定し直すときに開く。
+             アイコンの長押しの「ウィジェットを追加」からも開く（そのときは、決めたあとでホーム画面に置く）。
+             アプリ本体の画面の重なりとは別にして、開いても本体の画面を閉じない -->
+        <activity
+            android:name=".widget.WidgetConfigActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity="io.github.lighttable.widget">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".widget.SlideshowWidget"
+            android:exported="true"
+            android:label="@string/widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_slideshow_info" />
+        </receiver>
+
+        <!-- ウィジェットの写真のタップと、アイコンの長押しから置けた知らせの受け口（SPEC 4.5）。アプリの中からだけ -->
+        <receiver
+            android:name=".widget.WidgetActionReceiver"
+            android:exported="false" />
+
+        <!-- ウィジェットのロック解除のシャッフル：起こさないアラームの受け口（SPEC 4.5）。アプリの中からだけ -->
+        <receiver
+            android:name=".widget.WidgetAlarmReceiver"
+            android:exported="false" />
+
+        <!-- SD を挿した・抜いたとき：「接続したら通知」のカードなら、インポートへ進む通知を出す（SPEC 4.2）。
+             MEDIA_MOUNTED などは、マニフェストで受けられる暗黙のブロードキャストの例外 -->
+        <receiver
+            android:name=".importer.sd.SdMountReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_MOUNTED" />
+                <action android:name="android.intent.action.MEDIA_UNMOUNTED" />
+                <action android:name="android.intent.action.MEDIA_EJECT" />
+                <action android:name="android.intent.action.MEDIA_REMOVED" />
+                <action android:name="android.intent.action.MEDIA_BAD_REMOVAL" />
+                <data android:scheme="file" />
+            </intent-filter>
+        </receiver>
+
+        <!-- WorkManager のフォアグラウンドの仕事（取り込み）。種類を dataSync にする -->
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:foregroundServiceType="dataSync"
+            tools:node="merge" />
+    </application>
+</manifest>

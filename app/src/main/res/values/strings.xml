@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">LightTable</string>
+
+    <!-- 共通 -->
+    <string name="cd_back">戻る</string>
+    <string name="cd_more">その他の操作</string>
+    <string name="cd_settings">設定</string>
+    <string name="cd_select_mode">選択モード</string>
+    <string name="cd_new_only_clear">「新規のみ」を外す</string>
+    <string name="cd_remove_tag">タグ %1$s を外す</string>
+    <string name="cd_selected">選択中</string>
+    <string name="cd_not_selected">未選択</string>
+    <string name="cd_unavailable">この形式は取り込めない</string>
+    <!-- 2 つの情報を中黒でつなぐ（例：新規 24 枚 · 約 816 MB） -->
+    <string name="meta_join">%1$s · %2$s</string>
+    <string name="size_approx">約 %1$s</string>
+
+    <plurals name="photo_count">
+        <item quantity="one">%1$s 枚</item>
+        <item quantity="other">%1$s 枚</item>
+    </plurals>
+
+    <!-- ライブラリ -->
+    <string name="library_tab_albums">アルバム</string>
+    <string name="library_tab_tags">タグ</string>
+    <string name="library_tab_cameras">カメラ</string>
+    <string name="library_tab_map">地図</string>
+    <!-- 地名の取れない場所の見出し（緯度, 経度。SPEC 8.7） -->
+    <string name="place_coordinates" translatable="false">%1$s, %2$s</string>
+    <string name="library_action_show_folder">フォルダを表示</string>
+    <string name="library_action_create_tag">タグを作成</string>
+    <string name="sort_action">並び替え</string>
+    <string name="sort_newest">新しい順</string>
+    <string name="sort_count">枚数順</string>
+    <plurals name="sd_card_new_photos">
+        <item quantity="one">新規 %1$s 枚</item>
+        <item quantity="other">新規 %1$s 枚</item>
+    </plurals>
+    <string name="sd_card_import">インポート</string>
+    <!-- SD が読めなかったとき、もう一度読む -->
+    <string name="sd_rescan">読み直す</string>
+
+    <!-- インポート -->
+    <string name="import_title">インポート</string>
+    <string name="import_filter_new_only">新規のみ</string>
+    <string name="import_select_all">すべて選択</string>
+    <string name="import_deselect_all">選択解除</string>
+    <string name="import_badge_imported">取込済</string>
+    <string name="import_tag_add">タグ</string>
+    <!-- 選んだ枚数の短い言い方。文字を大きくしていて、長いほう（「n 枚の写真を選択中」）が 1 行に入らないときだけ使う -->
+    <plurals name="selected_short">
+        <item quantity="one">%1$s 枚を選択中</item>
+        <item quantity="other">%1$s 枚を選択中</item>
+    </plurals>
+    <plurals name="import_selected_count">
+        <item quantity="one">%1$s 枚の写真を選択中</item>
+        <item quantity="other">%1$s 枚の写真を選択中</item>
+    </plurals>
+    <string name="import_button">インポート</string>
+    <string name="import_destination_choose">取り込み先を選ぶ</string>
+    <string name="import_no_card">SD カードを接続してください</string>
+    <string name="import_pick_card">SD カードの DCIM フォルダを選んでください</string>
+    <string name="import_pick_again">このカードの DCIM フォルダを選んでください</string>
+    <string name="import_pick">フォルダを選ぶ</string>
+    <string name="import_debug_folder" translatable="false">フォルダを選ぶ（デバッグ）</string>
+    <string name="import_mode_both">RAW+JPG</string>
+    <string name="import_mode_jpg">JPG のみ</string>
+    <string name="import_mode_raw">RAW のみ</string>
+    <string name="import_menu_notify">接続したら通知</string>
+    <string name="date_pattern_section">yyyy.MM.dd E</string>
+    <string name="date_pattern_day">MM.dd</string>
+    <string name="date_pattern_weekday">E</string>
+    <string name="date_pattern_viewer">yyyy.MM.dd HH:mm</string>
+    <string name="date_pattern_viewer_date">yyyy.MM.dd</string>
+    <string name="date_pattern_viewer_time">HH:mm</string>
+    <string name="date_pattern_gallery_divider">MM.dd</string>
+    <string name="date_pattern_gallery_time">HH:mm</string>
+    <!-- ギャラリーの日付の右の、その日の枚数。日本語でも英語で出す（2026-11-27 に利用者が決めた） -->
+    <string name="gallery_day_count_one">1 PHOTOGRAPH</string>
+    <string name="gallery_day_count">%1$d PHOTOGRAPHS</string>
+    <plurals name="import_conflict_title">
+        <item quantity="one">同じ名前のファイルが %1$s 枚あります</item>
+        <item quantity="other">同じ名前のファイルが %1$s 枚あります</item>
+    </plurals>
+    <string name="import_conflict_skip">スキップ</string>
+    <string name="import_conflict_keep">両方残す</string>
+    <string name="destination_title">取り込み先</string>
+    <string name="destination_by_camera">カメラごとに選択</string>
+    <string name="destination_one">1 つのフォルダ</string>
+    <string name="destination_new">新しいフォルダ</string>
+    <string name="destination_new_label">フォルダ名（DCIM の中に作ります）</string>
+    <string name="destination_invalid">フォルダ名に使えない文字があります</string>
+    <!-- タグのシートの欄（探すのも、新しく作るのも、ここに打つ） -->
+    <string name="tags_sheet_field">タグを入力</string>
+    <string name="tags_sheet_create">「%1$s」を作成</string>
+    <string name="import_notification_channel">インポート</string>
+    <string name="import_notification_title">取り込み中</string>
+    <string name="sd_notification_channel">SD カードの接続</string>
+    <string name="sd_notification_title">SD カードを接続しました</string>
+    <string name="import_progress">%1$d / %2$d</string>
+    <!-- 取り込みの通知の、ステータスバーのチップ（Android 16 以降の Live Update）。取り込み中は済んだ数と全体、終わったら 5 秒だけ「完了」 -->
+    <string name="import_chip_progress">%1$d/%2$d</string>
+    <string name="import_chip_done">完了</string>
+    <!-- 完了の通知の本文 -->
+    <!-- 途中で失敗したとき：題名と、その下の行（全部済んだ写真の数 / 選んだ写真の数） -->
+    <string name="import_failed">取り込みが途中で失敗しました</string>
+    <string name="import_failed_done">%2$s 枚のうち %1$s 枚を取り込みました</string>
+    <plurals name="import_done">
+        <item quantity="one">%1$s 枚を取り込みました</item>
+        <item quantity="other">%1$s 枚を取り込みました</item>
+    </plurals>
+    <string name="import_left_on_card">%1$s の %2$s 件は SD に残っています</string>
+    <string name="import_retry">再試行</string>
+    <string name="import_open_album">アルバムを開く</string>
+    <string name="import_close">閉じる</string>
+    <!-- 空き容量が足りないとき、下部バーのサイズの場所に出す（足りない分） -->
+    <string name="import_space_short">空き容量があと %1$s 必要です</string>
+    <!-- 空き容量が足りずにインポートが無効なとき、ボタンの読み上げに添える -->
+    <string name="cd_import_space_short">空き容量不足</string>
+
+    <!-- 位置の焼き付け（SPEC 8） -->
+    <string name="geo_add">位置情報を付与</string>
+    <string name="geo_timeline">タイムライン</string>
+    <string name="geo_lead">Google マップのタイムラインから、写真に位置情報を付与します。</string>
+    <string name="geo_pick_file">書き出したファイルを選ぶ</string>
+    <string name="geo_export">タイムラインを書き出す</string>
+    <string name="geo_export_path">位置情報サービス › タイムライン › エクスポート</string>
+    <string name="geo_clock_note">カメラの時刻設定を行ってください。</string>
+    <!-- 位置を書きかけたまま、書く許可が消えて元に戻せない写真のお知らせ（ライブラリ。E-1） -->
+    <string name="geo_restore_title">位置情報の付与が途中の写真があります</string>
+    <string name="geo_restore_action">元に戻す</string>
+    <!-- 書く許可がなくて位置を書けなかった写真の続き（ライブラリのお知らせ。E-19） -->
+    <string name="geo_resume_action">続ける</string>
+    <string name="geo_pick_again">タイムラインのファイルを選んでください</string>
+    <!-- タイムラインは読めたが、写真の時期の記録がないとき（K-7） -->
+    <string name="geo_pick_period">撮影した時期を含むファイルを選んでください</string>
+    <plurals name="geo_sheet_title">
+        <item quantity="one">%1$s 枚に位置情報を付与</item>
+        <item quantity="other">%1$s 枚に位置情報を付与</item>
+    </plurals>
+    <plurals name="geo_done">
+        <item quantity="one">%1$s 枚に位置情報を付与しました</item>
+        <item quantity="other">%1$s 枚に位置情報を付与しました</item>
+    </plurals>
+    <!-- 選んだ写真のすべてに、もう位置があるとき（K-11） -->
+    <string name="geo_already">選択した写真には、すでに位置情報が付与されています</string>
+    <string name="import_cancel">中止</string>
+
+    <!-- 写真一覧 -->
+    <string name="album_aspect_fit">アスペクト比</string>
+    <string name="album_aspect_square">正方形</string>
+    <string name="cd_view_grid">グリッドで表示</string>
+    <string name="cd_view_gallery">ギャラリーで表示</string>
+    <string name="cd_select_day">%1$s の写真をすべて選ぶ</string>
+    <plurals name="album_selected">
+        <item quantity="one">%1$s 枚の写真を選択中</item>
+        <item quantity="other">%1$s 枚の写真を選択中</item>
+    </plurals>
+    <string name="cd_close_selection">選択をやめる</string>
+    <string name="cd_shot_pair">RAW と %1$s</string>
+    <string name="cd_shot_edited">編集した写真と元の写真</string>
+    <string name="cd_unreadable">表示できない写真</string>
+    <string name="cd_tag">タグ</string>
+    <!-- ギャラリーの末尾の枚数（例：— 142 —）と、冒頭の期間（例：2026.10.17 — 10.20） -->
+    <string name="gallery_end">— %1$s —</string>
+    <string name="gallery_period">%1$s — %2$s</string>
+    <string name="cd_play">再生</string>
+    <!-- ビューアの写真をタップしたときの読み上げの操作（上下の表示・横向きの右の列を出し入れする。H-11） -->
+    <string name="cd_viewer_toggle_controls">操作の表示を切り替え</string>
+    <string name="cd_filmstrip">前後の写真</string>
+
+    <!-- 共通の操作 -->
+    <string name="action_retry">もう一度</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_create">作成</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">削除</string>
+    <string name="action_rename">名前を変更</string>
+
+    <!-- 日付（カメラの行の「最終 10.27」など）。言語ごとに並びを変えられる -->
+    <string name="date_pattern_this_year">MM.dd</string>
+    <string name="date_pattern_other_year">yyyy.MM.dd</string>
+    <!-- %2$d はほかの機種の数（英語だけが使う。日本語は「ほか」） -->
+    <string name="camera_more">%1$s ほか</string>
+    <string name="camera_unknown">不明なカメラ</string>
+
+    <!-- 初回起動：権限の説明 -->
+    <string name="onboarding_title">写真へのアクセス許可が必要です</string>
+    <string name="onboarding_body">登録したフォルダの写真を表示するために使います。</string>
+    <string name="onboarding_allow">許可する</string>
+    <string name="onboarding_open_settings">設定を開く</string>
+    <string name="permission_partial_title">すべての写真へのアクセスが必要です</string>
+    <string name="permission_allow_all">すべて許可する</string>
+
+    <!-- ライブラリ -->
+    <string name="sd_card_connected">SD カード</string>
+
+    <!-- アルバム・タグの操作 -->
+    <string name="album_menu_rename">表示名を変更</string>
+    <string name="album_menu_unregister">非表示</string>
+    <string name="album_rename_title">表示名を変更</string>
+    <string name="album_unregister_title">「%1$s」を非表示にしますか？</string>
+    <string name="tag_create_title">タグを作成</string>
+    <!-- まだ写真のないタグ：写真を選んでタグを付ける（ボタンと、開いた画面の題名） -->
+    <string name="tag_pick_photos">写真を選ぶ</string>
+    <!-- アルバムで絞り込まない -->
+    <string name="tag_pick_all">すべて</string>
+    <string name="tag_name_label">名前</string>
+    <string name="tag_name_exists">同じ名前のタグがあります</string>
+    <string name="tag_rename_title">タグの名前を変更</string>
+    <string name="tag_delete_title">タグ「%1$s」を削除しますか？</string>
+
+    <!-- フォルダを表示（登録） -->
+    <string name="folders_title">フォルダを表示</string>
+    <string name="folders_root">内部ストレージ</string>
+    <plurals name="folders_selected">
+        <item quantity="one">%1$s 件を表示</item>
+        <item quantity="other">%1$s 件を表示</item>
+    </plurals>
+    <string name="folders_apply">完了</string>
+    <string name="cd_folder_selected">表示する</string>
+    <string name="cd_folder_not_selected">表示しない</string>
+
+    <!-- インポートの全画面表示 -->
+    <string name="action_view_large">大きく表示</string>
+    <string name="action_open">開く</string>
+    <string name="cd_viewer_close">閉じて一覧に戻る</string>
+    <string name="cd_viewer_select">選択</string>
+    <!-- インポートの全画面表示の下の列で、いま大きく出している写真（読み上げ） -->
+    <string name="cd_strip_current">表示中</string>
+    <!-- 読み上げで、状態を 2 つ続けるとき（「表示中、選択中」） -->
+    <string name="cd_state_join">%1$s、%2$s</string>
+    <string name="viewer_version_edit">編集した %1$s</string>
+    <string name="viewer_version_developed">現像した %1$s</string>
+    <string name="viewer_cover_pin">サムネイルにする</string>
+    <string name="viewer_cover_unpin">サムネイルの固定をやめる</string>
+    <string name="viewer_position">%1$s / %2$s</string>
+    <plurals name="import_viewer_selected">
+        <item quantity="one">%1$s 枚の写真を選択中</item>
+        <item quantity="other">%1$s 枚の写真を選択中</item>
+    </plurals>
+
+    <!-- 設定 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_import">インポート</string>
+    <string name="settings_raw_jpg">取り込むファイル</string>
+    <string name="settings_destinations">機種と取り込み先</string>
+    <string name="settings_sd_cards">SD カードの通知</string>
+    <string name="settings_about">アプリについて</string>
+    <string name="settings_licenses">ライセンス</string>
+    <string name="settings_version">バージョン</string>
+
+    <!-- ライセンス（名前は固有名詞） -->
+    <string name="license_fonts">書体</string>
+    <string name="license_libraries">ライブラリ</string>
+    <string name="license_ofl" translatable="false">SIL Open Font License 1.1</string>
+    <string name="license_apache" translatable="false">Apache License 2.0</string>
+    <string name="license_noto_sans_jp" translatable="false">Noto Sans JP</string>
+    <string name="license_jetbrains_mono" translatable="false">JetBrains Mono</string>
+    <string name="license_shippori_mincho" translatable="false">Shippori Mincho</string>
+    <string name="license_androidx" translatable="false">AndroidX</string>
+    <string name="license_kotlin" translatable="false">Kotlin · kotlinx</string>
+    <string name="license_coil" translatable="false">Coil</string>
+    <string name="license_maps_compose" translatable="false">Maps Compose</string>
+    <string name="license_compose_multiplatform" translatable="false">Compose Multiplatform</string>
+    <string name="license_okio" translatable="false">Okio</string>
+    <string name="license_accompanist" translatable="false">Accompanist</string>
+    <string name="license_maps_utils" translatable="false">Maps SDK for Android Utility Library</string>
+    <string name="license_guava" translatable="false">Guava ListenableFuture</string>
+    <string name="license_jspecify" translatable="false">JSpecify</string>
+    <string name="license_jetbrains_annotations" translatable="false">JetBrains Java Annotations</string>
+    <string name="license_play_services" translatable="false">Google Play services</string>
+    <string name="license_open_source">含まれるオープンソース</string>
+
+    <!-- デバッグ用の部品カタログ -->
+    <string name="catalog_title" translatable="false">部品カタログ</string>
+
+    <!-- ビューアの操作バー（SPEC 4.3.1〜4.3.4） -->
+    <string name="cd_share">共有</string>
+    <string name="cd_edit">編集</string>
+    <string name="cd_delete">削除</string>
+    <string name="delete_sheet_title">ゴミ箱に移す</string>
+    <string name="delete_all">すべて</string>
+    <string name="delete_edits_only">編集済みだけ</string>
+    <string name="delete_originals_only">元の写真だけ</string>
+    <string name="delete_raw_and">RAW と %1$s</string>
+    <string name="delete_only">%1$s だけ</string>
+    <plurals name="delete_file_count">
+        <item quantity="other">%1$s ファイル</item>
+    </plurals>
+
+    <!-- 編集（SPEC 4.3.3） -->
+    <string name="edit_save">保存</string>
+    <string name="cd_edit_close">編集をやめる</string>
+    <string name="cd_rotate_left">左へ 90° 回す</string>
+    <string name="cd_edit_undo">元に戻す</string>
+    <string name="cd_edit_redo">やり直す</string>
+    <string name="edit_reset">リセット</string>
+    <string name="cd_edit_angle">角度</string>
+    <string name="edit_ratio_free">自由</string>
+    <string name="edit_ratio_original">オリジナル</string>
+    <string name="edit_discard_title">変更内容を破棄しますか？</string>
+    <string name="edit_discard">破棄</string>
+    <string name="edit_continue">編集を続行</string>
+    <string name="edit_save_failed">保存に失敗しました</string>
+    <string name="edit_open_failed">開けませんでした</string>
+
+    <!-- ウィジェット（SPEC 4.5） -->
+    <string name="widget_name">シャッフル</string>
+    <string name="widget_add">ウィジェットを追加</string>
+    <string name="widget_pick_title">写真を選ぶ</string>
+    <string name="widget_config_title">ウィジェット</string>
+    <string name="widget_pick_done">完了</string>
+    <plurals name="widget_selected">
+        <item quantity="one">%1$s 件を選択中</item>
+        <item quantity="other">%1$s 件を選択中</item>
+    </plurals>
+    <string name="widget_display">表示</string>
+    <string name="widget_square">正方形</string>
+    <string name="widget_aspect">アスペクト比</string>
+    <string name="widget_monochrome">モノクロ</string>
+    <string name="widget_shuffle">シャッフル</string>
+    <string name="widget_shuffle_unlock">ロック解除</string>
+    <string name="widget_shuffle_hourly">1 時間ごと</string>
+    <string name="widget_shuffle_daily">毎日</string>
+    <string name="widget_empty">写真を選ぶ</string>
+    <string name="widget_tap_hint">ウィジェットをタップして写真を切り替えます。</string>
+    <string name="widget_open_app">LightTable を開く</string>
+
+    <!-- 複数選択の操作（SPEC 4.3.5） -->
+    <string name="cd_move">アルバムに移す</string>
+    <string name="cd_geo">位置情報を付与</string>
+    <string name="cd_geo_clear">位置情報の付与をやめる</string>
+    <string name="move_sheet_title">アルバムに移す</string>
+    <string name="move_new_folder">新しいフォルダ</string>
+    <string name="move_new_folder_label">フォルダ名（Pictures の中に作ります）</string>
+    <!-- 選んだ写真が多すぎて灰色になったボタンを押したとき -->
+    <string name="share_limit">一度に共有できるのは %1$s 枚までです</string>
+    <string name="bulk_limit_photos">一度に操作できるのは %1$s 枚までです</string>
+    <string name="bulk_limit_files">一度に操作できるのは %1$s ファイルまでです</string>
+    <string name="move_failed">移すのに失敗した写真があります</string>
+    <!-- アルバムに移す・位置を付けるの通知（取り込みの通知と同じ形。G-2・E-1） -->
+    <string name="move_notification_channel">アルバムに移す</string>
+    <string name="move_notification_title">アルバムに移しています</string>
+    <plurals name="move_done">
+        <item quantity="one">%1$s 枚を移しました</item>
+        <item quantity="other">%1$s 枚を移しました</item>
+    </plurals>
+    <string name="geo_notification_channel">位置情報の付与</string>
+    <string name="geo_notification_title">位置情報を付与しています</string>
+    <string name="task_progress">%1$d / %2$d</string>
+    <string name="task_chip_progress">%1$d/%2$d</string>
+    <string name="task_chip_done">完了</string>
+    <plurals name="delete_multi_title">
+        <item quantity="other">%1$s 枚をゴミ箱に移す</item>
+    </plurals>
+</resources>

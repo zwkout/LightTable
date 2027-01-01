@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- シャッフルのウィジェット（2×2。ファイル名は前の「スライドショー」のまま）。置くときに設定画面を開き、あとから長押しでも設定し直せる。
+     大きさは 2×2 で固定（resizeMode="none"。2026-11-17 に利用者が決めた）。
+     写真の入れ替えは WorkManager で行うので、端末からの定期の更新（updatePeriodMillis）は使わない -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="io.github.lighttable.widget.WidgetConfigActivity"
+    android:initialLayout="@layout/widget_slideshow"
+    android:minHeight="110dp"
+    android:minWidth="110dp"
+    android:previewLayout="@layout/widget_preview"
+    android:resizeMode="none"
+    android:targetCellHeight="2"
+    android:targetCellWidth="2"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />

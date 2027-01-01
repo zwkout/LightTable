@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 共有（3 つの丸を線でつなぐ形）。線のアイコン（24 グリッド、線幅 1.6）。design/source/Viewer・ViewerEdit から写した。色は使う側で tint する -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M15,5.5a2.5,2.5 0,1 0,5,0a2.5,2.5 0,1 0,-5,0z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4,12a2.5,2.5 0,1 0,5,0a2.5,2.5 0,1 0,-5,0z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M15,18.5a2.5,2.5 0,1 0,5,0a2.5,2.5 0,1 0,-5,0z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8.7,10.7l6.6,-3.9M8.7,13.3l6.6,3.9"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

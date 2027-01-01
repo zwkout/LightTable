@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ギャラリーで表示（写真一覧の表示の切り替え）。大きな 1 枚と、下に小さな 1 枚とキャプションの線。色は使う側で tint する -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5,4h14a1,1 0,0 1,1 1v7a1,1 0,0 1,-1 1h-14a1,1 0,0 1,-1 -1v-7a1,1 0,0 1,1 -1z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M5,16h4.5a1,1 0,0 1,1 1v2a1,1 0,0 1,-1 1h-4.5a1,1 0,0 1,-1 -1v-2a1,1 0,0 1,1 -1z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14,18h6"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round" />
+</vector>

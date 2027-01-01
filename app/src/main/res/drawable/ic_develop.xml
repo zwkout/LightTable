@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 現像の書き出しの印（ビューアの版の札）。2 本のつまみ（動かしたあとの調整のスライダー）。2026-11-24 に利用者が選んだ。
+     前は設定のボタンの形だった（設定は歯車に替えた）。札の文字と並ぶ 12dp ほどで使うので、線幅は 2。
+     線のアイコン（24 グリッド）。色は使う側で tint する -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4,7h10M18,7h2M4,17h4M12,17h8"
+        android:strokeWidth="2"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14,7a2,2 0,1 0,4,0a2,2 0,1 0,-4,0z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8,17a2,2 0,1 0,4,0a2,2 0,1 0,-4,0z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

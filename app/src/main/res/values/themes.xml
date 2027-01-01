@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 画面は Compose の LightTableTheme で描く。ここは起動直後の地の色と、起動画面（白い地に、コマが並んで 1 コマを引き出す動くアイコン。design/icon/README.md） -->
+    <style name="Theme.LightTable" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowSplashScreenBackground">@android:color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_animated</item>
+        <!-- 動くアイコンの長さ。design/icon/gen.py の SPLASH_TOTAL と合わせる -->
+        <item name="android:windowSplashScreenAnimationDuration">640</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ic_launcher_background</item>
+    </style>
+</resources>

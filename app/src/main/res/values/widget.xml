@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ウィジェット（SPEC 4.5）。ホーム画面の側で描くので、Compose のトークンではなくここに置く。設定画面の見本もこの値を読む -->
+    <!-- ウィジェットの角丸 -->
+    <dimen name="widget_radius">20dp</dimen>
+    <!-- 写真のまわりの白い余白（上下左右とも同じ） -->
+    <dimen name="widget_margin">10dp</dimen>
+    <!-- 写真の角丸（ウィジェットの角丸 − 余白。外と内の丸みの中心がそろう） -->
+    <dimen name="widget_radius_inner">10dp</dimen>
+    <!-- タップで次の写真へ送る動きの長さ（ミリ秒） -->
+    <integer name="widget_slide_ms">350</integer>
+    <color name="widget_tile">#FFFFFF</color>
+    <!-- 写真を読むまでの地（surfaceVariant） -->
+    <color name="widget_placeholder">#F2F2EF</color>
+    <!-- 写真がないときの印（inkMuted） -->
+    <color name="widget_empty_icon">#5F5F5B</color>
+
+    <!-- 2 つのレイアウト（widget_slideshow・widget_slideshow_square）で同じ部分。違うのは写真の入れ物の中と、正方形では台を枠の短いほうに合わせることだけ（D-11） -->
+    <!-- 白い台。id を android:id/background にして自分で角丸に切ると、ホーム画面は別の角丸で切り直さない（id はレイアウトに書く） -->
+    <style name="LtWidget.Tile" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_tile</item>
+        <item name="android:clipToOutline">true</item>
+        <item name="android:padding">@dimen/widget_margin</item>
+    </style>
+
+    <!-- 写真を送る範囲（角丸で切る） -->
+    <style name="LtWidget.Clip" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_clip</item>
+        <item name="android:clipToOutline">true</item>
+        <item name="android:contentDescription">@string/widget_name</item>
+    </style>
+
+    <!-- 写真の入れ物 2 つを入れ替える。タップで次の写真が下から入り、前の写真は上へ抜ける -->
+    <style name="LtWidget.Flipper" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:animateFirstView">false</item>
+        <item name="android:autoStart">false</item>
+        <item name="android:inAnimation">@anim/widget_slide_in</item>
+        <item name="android:outAnimation">@anim/widget_slide_out</item>
+    </style>
+</resources>

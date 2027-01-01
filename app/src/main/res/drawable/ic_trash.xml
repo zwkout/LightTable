@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 削除（ゴミ箱）。線のアイコン（24 グリッド、線幅 1.6）。design/source/Viewer・ViewerEdit から写した。色は使う側で tint する -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4,6.5h16M9.5,6.5V4.5h5v2M6.5,6.5l1,13a1.5,1.5 0,0 0,1.5,1.4h6a1.5,1.5 0,0 0,1.5,-1.4l1,-13M10,10.5v6M14,10.5v6"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF161616"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

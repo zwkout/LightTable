@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ランチャーアイコンの背景（白）。起動画面のアイコンの台の色にも使う -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

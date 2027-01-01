@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 正方形のウィジェットの大きさを決める、見えない正方形（widget_slideshow_square）。どの枠よりも大きくしておき、枠に合わせて縮ませる -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size android:width="2000dp" android:height="2000dp" />
+    <solid android:color="@android:color/transparent" />
+</shape>

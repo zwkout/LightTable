@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- デバッグビルドだけ：adb から索引の作成を試すための受け口 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 位置情報の書き込みの検証（debug/GeoProbe.kt）。adb の pm grant / revoke で切り替える -->
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+    <application>
+        <!-- adb（shell）からだけ受ける。DUMP は shell が持ち、ふつうのアプリには与えられない（J-13） -->
+        <receiver
+            android:name=".debug.DebugReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+    </application>
+</manifest>

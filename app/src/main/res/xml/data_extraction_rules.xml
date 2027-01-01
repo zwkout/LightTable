@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- バックアップと、別の端末への引き継ぎで持っていくもの（SPEC 9）。
+     持っていく：データベース（アルバムの登録、タグ、機種ごとの取り込み先、機種の表示名、取込済の記録、編集の設定）と、表示の設定（settings）。
+     置いていく：その端末でしか意味のないもの。
+       sd_trees   SD カードを読む許可（URI の権限は端末ごと。新しい端末では、もう一度フォルダを選ぶ）
+       sd_labels  上のカードの、端末が付けていた名前（許可と一緒に置いていく）
+       sd_names   上のカードに利用者が付けた名前（同じ）
+       sd_notify  「接続したら通知」を入れたカード（上の許可がないと働かない）
+       widgets    ホーム画面のウィジェットの設定（ウィジェットの番号は端末ごと）
+       device     通知の許可を求めたか、位置の許可を求めたか（新しい端末では、もう一度求める）
+     サムネイルは cache に、取り込みの仕事（WorkManager）は no_backup にあるので、もともと含まれない -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="sd_trees.xml" />
+        <exclude domain="sharedpref" path="sd_labels.xml" />
+        <exclude domain="sharedpref" path="sd_names.xml" />
+        <exclude domain="sharedpref" path="sd_notify.xml" />
+        <exclude domain="sharedpref" path="widgets.xml" />
+        <exclude domain="sharedpref" path="device.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="sd_trees.xml" />
+        <exclude domain="sharedpref" path="sd_labels.xml" />
+        <exclude domain="sharedpref" path="sd_names.xml" />
+        <exclude domain="sharedpref" path="sd_notify.xml" />
+        <exclude domain="sharedpref" path="widgets.xml" />
+        <exclude domain="sharedpref" path="device.xml" />
+    </device-transfer>
+</data-extraction-rules>

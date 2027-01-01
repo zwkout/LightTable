@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ウィジェットを選ぶ一覧に出す見本（白い台と、写真の場所） -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_tile"
+    android:padding="@dimen/widget_margin">
+
+    <!-- ホーム画面が描く（RemoteViews）ので AppCompat の app:tint は効かない。android:tint のままにする -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/widget_photo_inner"
+        android:importantForAccessibility="no"
+        android:scaleType="center"
+        android:src="@drawable/ic_logo"
+        android:tint="@color/widget_empty_icon"
+        tools:ignore="UseAppTint" />
+</FrameLayout>

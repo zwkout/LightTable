@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- シャッフルのウィジェット・アスペクト比（SPEC 4.5）。白い台の中に写真を 1 枚。タップで次の写真が下から入り、前の写真は上へ抜ける。
+     写真の入れ物は 2 つ（widget_slot_0 / 1）。見えていない方に次の写真を先に入れておき、タップで入れ替える（WidgetUpdater）。
+     ViewFlipper はビューの動き（anim）を使えるので、写真の高さに対する割合で、平行に送れる。
+     台・送りの動き・空のロゴは widget_slideshow_square と同じ（res/values/widget.xml の LtWidget.* と widget_empty_logo）。
+     正方形は widget_slideshow_square（入れ物の中と、台を正方形にするところだけが違う） -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    style="@style/LtWidget.Tile">
+
+    <FrameLayout
+        android:id="@+id/widget_clip"
+        style="@style/LtWidget.Clip">
+
+        <ViewFlipper
+            android:id="@+id/widget_flipper"
+            style="@style/LtWidget.Flipper">
+
+            <FrameLayout
+                android:id="@+id/widget_slot_0"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/widget_photo_0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/widget_photo_inner"
+                    android:clipToOutline="true"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/widget_slot_1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/widget_photo_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/widget_photo_inner"
+                    android:clipToOutline="true"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter" />
+            </FrameLayout>
+        </ViewFlipper>
+    </FrameLayout>
+
+    <include layout="@layout/widget_empty_logo" />
+</FrameLayout>
